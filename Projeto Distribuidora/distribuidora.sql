@@ -2,12 +2,12 @@
 -- PostgreSQL database dump
 --
 
-\restrict MKonNbEGiRYuYMXHJObQswGUqk5Lw8p4jVmWo4OTp3eXm3sBeqk2ofbE0xVPSWH
+\restrict 5b4dQbMBnx5vMge6BNY45uy4NE7UNofaT5BVVpt1gNg7JsamXP1keBmTt5dvudI
 
 -- Dumped from database version 18.7
 -- Dumped by pg_dump version 18.7
 
--- Started on 2026-11-30 22:18:43
+-- Started on 2026-11-30 22:48:46
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
@@ -654,11 +654,11 @@ ALTER TABLE ONLY public.produto
     ADD CONSTRAINT produto_id_fabrica_fkey FOREIGN KEY (id_fabrica) REFERENCES public.fabrica(id_fabrica);
 
 
--- Completed on 2026-11-30 22:18:44
+-- Completed on 2026-11-30 22:48:47
 
 --
 -- PostgreSQL database dump complete
 --
 
-\unrestrict MKonNbEGiRYuYMXHJObQswGUqk5Lw8p4jVmWo4OTp3eXm3sBeqk2ofbE0xVPSWH
+\unrestrict 5b4dQbMBnx5vMge6BNY45uy4NE7UNofaT5BVVpt1gNg7JsamXP1keBmTt5dvudI
 

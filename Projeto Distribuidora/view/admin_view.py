@@ -1,4 +1,4 @@
-from services.produto_services import insert_produtos, listar_produtos, atualizar_produtos, excluir_produtos
+from services.produto_services import insert_produtos, listar_produtos, atualizar_produtos, excluir_produtos, buscar_produtos
 from services.cliente_services import insert_clientes, listar_clientes
 from services.pedido_services import listar_pedidos, atualizar_status_pedido
 from services.entrega_services import insert_entregas, atualizar_status_entrega, listar_entregas
@@ -20,7 +20,8 @@ def menu_admin():
         print("10 - Atualizar status da entrega")
         print("11 - Listar entregas")
         print("12 - Listar itens dos pedidos")
-        print("13 - Voltar ao menu inicial")
+        print("13 - Buscar produtos pelo nome")
+        print("14 - Voltar ao menu inicial")
 
         opcao = input("Digite uma opção: ")
 
@@ -192,6 +193,23 @@ def menu_admin():
                 print("Nenhum item encontrado!")
 
         elif opcao == "13":
+            nome = input("Digite o nome do produto: ")
+            produtos = buscar_produtos(nome)
+
+            if produtos:
+                for produto in produtos:
+                    print("\n===== PRODUTO =====")
+                    print(f"ID: {produto[0]}")
+                    print(f"Nome: {produto[1]}")
+                    print(f"Categoria: {produto[2]}")
+                    print(f"Preço: R$ {float(produto[3]):.2f}")
+                    print(f"Estoque: {produto[4]}")
+                    print(f"Unidade de medida: {produto[5]}")
+                    print(f"ID da fábrica: {produto[6]}")
+            else:
+                print("Nenhum produto encontrado!")
+
+        elif opcao == "14":
             print("Voltando ao menu inicial...")
             break
 
